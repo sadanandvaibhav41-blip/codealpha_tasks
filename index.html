@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌍 Smart Language Translator</h2>
+
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <div class="dropdowns">
+        <select id="sourceLang">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="mr">Marathi</option>
+        </select>
+
+        <span>➡</span>
+
+        <select id="targetLang">
+            <option value="hi">Hindi</option>
+            <option value="en">English</option>
+            <option value="mr">Marathi</option>
+        </select>
+    </div>
+
+    <button onclick="translateText()">Translate</button>
+
+    <textarea id="outputText" placeholder="Translated text..." readonly></textarea>
+
+    <button onclick="copyText()">Copy</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
